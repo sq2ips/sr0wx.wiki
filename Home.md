@@ -4,4 +4,4 @@ Spis treści:
 * [Home](Home)
 * [Wprowadzenie](Wprowadzenie)
 * [Działanie](Działanie)
-* [Instalacja][]
+* [Instalacja]()
