@@ -8,6 +8,16 @@ W okolicy sierpnia 2022 razem z zespołem klubu sp2zie postanowiliśmy reaktywow
 # Licencja
 Projekt jest na oryginalnej licencji sq6jnx [Apache License 2.0](../blob/master/LICENSE) i zgodnie z artykułem 4 wprowadzone przeze mnie modyfikacje w głównym skrypcie oraz pochodnych można zobaczyć tutaj (TODO), moduły są zakończone znakiem oznaczającym ich autora sq9atk lub sq2ips.
 
+# Słownik pojęć
+Oto słownik używanych w tym programie jak i kodzie pojęć
+- rdzeń, główny skrypt - program sr0wx.py będący głównym programem uruchamiającym wszystkie moduły a następnie łączącym zwrócony przez nie tekst w jeden komunikat a następnie je odtwarzającym,
+- moduł (danych), poszczególny program znajdujący się w katalogu modules/ pobierający dane o wybranym parametrze pobieranym ze źródła zazwyczaj sieciowego, który jest uruchamiany przez rdzeń
+- sampel, fraza, słowo - pojedynczy plik dźwiękowy zlokalizowany w module językowym będący jednym słowem czasami ich grupą, z których składają się zwrócony przez moduł komunikat.
+- znak - unikalny radioamatorski znak wywoławczy zdobywany po otrzymaniu [amatorskiego pozwolenia radiowego](https://bip.uke.gov.pl/jak-uzyskac-rezerwacje--pozwolenie--zezwolenie-tresc/pozwolenia-amatorskie,6,0.html)
+
+# Pozwolenie
+Aby bezobsługowa stacja automatyczna mogła nadawać na paśmie amatorskim, na które przeznaczony jest ten program (chociaż nic nie zabrania używania go na paśmie PMR czy CB) należy posiadać pozwolenie radiowe kategorii 5, punkt *Pozwolenie kategorii 5* w [tym artykule](https://bip.uke.gov.pl/jak-uzyskac-rezerwacje--pozwolenie--zezwolenie-tresc/pozwolenia-amatorskie,6,0.html)
+
 # Pierwsze kroki
 Aby postawić własną stację pogodową należy w pierwszej kolejności:
 - pobrać i zainstalować ten projekt (TODO),
