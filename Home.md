@@ -2,5 +2,4 @@ Oto dokumentacja mojej wersji projektu sr0wx, postaram się tutaj zawrzeć infor
 
 * [Home](Home)
 * [Wprowadzenie](Wprowadzenie)
-* 
 * [Działanie](Działanie)
