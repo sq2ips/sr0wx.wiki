@@ -27,23 +27,23 @@ jego funkcja `get_data()` sprawdza czas używając biblioteki datetime, np. 12:0
 
 lista wszystkich modułów:
 * activity_map.py
-*airly_sq9atk.py
-*air_pollution_sq9atk.py
-*baltyk_sq2ips.py
-*calendar_sq2ips.py
-*calendar_sq9atk.py
-*fires_sq2ips.py
-*geo_magnetic_sq9atk.py
-*imgw_podest_sq2ips.py
-*meteoalert_sq2ips.py
-*meteo_sq9atk.py
-*meteostation_sq2ips.py
-*meteo_yr_sq2ips.py
-*openweather_sq9atk.py
-*propagation_sq2ips.py
-*propagation_sq9atk.py
-*radioactive_sq2ips.py
-*radioactive_sq9atk.py
-*spaceweather_sq2ips.py
-*time_sq2ips.py
-*vhf_tropo_sq9atk.py
+* airly_sq9atk.py
+* air_pollution_sq9atk.py
+* baltyk_sq2ips.py
+* calendar_sq2ips.py
+* calendar_sq9atk.py
+* fires_sq2ips.py
+* geo_magnetic_sq9atk.py
+* imgw_podest_sq2ips.py
+* meteoalert_sq2ips.py
+* meteo_sq9atk.py
+* meteostation_sq2ips.py
+* meteo_yr_sq2ips.py
+* openweather_sq9atk.py
+* propagation_sq2ips.py
+* propagation_sq9atk.py
+* radioactive_sq2ips.py
+* radioactive_sq9atk.py
+* spaceweather_sq2ips.py
+* time_sq2ips.py
+* vhf_tropo_sq9atk.py
