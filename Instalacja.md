@@ -24,12 +24,16 @@ Przed instalacją samego programu należy zainstalować system Linux. Jeżeli sy
 
 W przypadku Raspberry Pi najlepiej skorzystać z Imagera aby wgrać system na kartę SD, można to zrobić tak, aby nie było potrzeby podłączanie ekranu czy klawiatury czyli aby do urządzenia łączyć się zdalnie za pomocą ssh, jak to zrobić dobrze opisane jest [tutaj](https://medium.com/@bezzam/setting-up-a-raspberry-pi-without-a-monitor-headless-9a3c2337f329). Są jednak drobne zastrzeżenia, przy wybieraniu systemu zdecydowanie polecam wersję  Raspberry Pi OS Lite, czyli taką bez interfejsu graficznego, gdyż nie będzie on potrzebny.
 Po ustawieniu hasła WIFI (chyba, że jest opcja podłączenia kabla sieciowego), hasła użytkownika, strefy czasowej itp. można wgrać obraz na kartę.
-Ważne aby komputer, z którego będziemy chcieli się łączyć był podłączony do tej samej sieci co Raspberry Pi.
-Teraz trzeba się połączyć przez ssh, aby to zrobić w komputerze z Windowsem można użyć [PyTTY](https://www.putty.org/), albo komendy ssh w cmd. W przypadku Linuxa można użyć komendy ssh. Można użyć nazwy hosta ustawionej w konfiguracji, domyślnie *raspberrypi.local*. W PuTTY po wpisaniu adresu i portu 22, po upewnieniu się, że zaznaczone jest SSH można wybrać Open. Otworzy się okno konsoli, w którym należy wpisać nazwę urzytkownika i hasło z konfiguracji. Jeżeli wszystko zadziałało powinien pokazać się komunikat powitalny a następnie zielony prompt.
 
 ### Inny komputer
 
 Na każdym innym komputerze polecam zainstalować [debiana](https://www.debian.org/), jest uniwersalny, prosty w instalacji oraz użytkowaniu i dość stabilny. Tutaj jest [instrukcja instalacji](https://wiki.debian.org/DebianInstallPolish), polecam wersję "Network install". Uwaga, dla uproszczenia instalacji najlepiej instalować system na całym dysku co wiąże się z usunięciem wszystkich zapisanych tak wcześniej danych. Podczas instalacji gdy pojawi się pytanie i wybranie dodatkowych składników do zainstalowania polecam zaznaczyć tylko podstawowe narzędzia i SSH
+
+#### Po Instalacji
+Gdy instalacja dobiegnie końca a komputer się zresetuje powinien pojawić się komunikat\
+`Debian GNU/Linux 12 (nazwa komputera) tty1
+(nazwa komputera) login: `
+Należy zalogować się tu wpisać nazwę użytkownika oraz hasło jakie zostały ustawione podczas instalacji. Po logowaniu pokarze się komunikat powitalny a niżej tak zwany prompt, do którego będzie można wpisywać komendy.
 
 #### WIFI
 Jeżeli komputer nie ma możliwości podłączenia przewodowego do sieci a ma kartę wifi można podłączyć się do internetu używając:
@@ -72,3 +76,10 @@ ip route
 wyświetli się tekst, podobny do tego:\
 ![2024-07-20_12-31](https://github.com/user-attachments/assets/c3fedc11-2d35-4337-bfe5-218622f3e265)\
 W linijce z początkiem default na końcu jest adres ip, w tym przypadku 192.168.8.103.
+
+## Połączenie po SSH
+Teraz gdy system jest zainstalowany są dwie opcje, można albo całą konfiguracje przeprowadzić poprzez ekran i klawiaturę podłączoną do komputera albo skorzystać z ssh i połączenia zdalnego.
+
+W przypadku 
+
+Teraz trzeba się połączyć przez ssh, aby to zrobić w komputerze z Windowsem można użyć [PyTTY](https://www.putty.org/), albo komendy ssh w cmd. W przypadku Linuxa można użyć komendy ssh. Można użyć nazwy hosta ustawionej w konfiguracji, domyślnie *raspberrypi.local*. W PuTTY po wpisaniu adresu i portu 22, po upewnieniu się, że zaznaczone jest SSH można wybrać Open. Otworzy się okno konsoli, w którym należy wpisać nazwę urzytkownika i hasło z konfiguracji. Jeżeli wszystko zadziałało powinien pokazać się komunikat powitalny a następnie zielony prompt.
