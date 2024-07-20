@@ -9,7 +9,9 @@
     "order": [
       "Home.md",
       "Wprowadzenie.md",
-      "Działanie.md"
+      "Działanie.md",
+      "Instalacja.md",
+      "Moduły.md"
     ]
   },
   "separator": ":-",
