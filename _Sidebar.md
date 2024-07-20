@@ -2,6 +2,8 @@
   * [Wprowadzenie](./Wprowadzenie)
   * [Działanie](./Działanie)
   * [Instalacja](./Instalacja)
+  * [Konfiguracja](./Konfiguracja)
+    * [config.py](./Konfiguracja%3A-config.py)
   * [Moduły](./Moduły)
     * [activity_map](./Moduły%3A-activity_map)
 

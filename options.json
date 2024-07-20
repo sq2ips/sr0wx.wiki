@@ -11,7 +11,10 @@
       "Wprowadzenie.md",
       "Działanie.md",
       "Instalacja.md",
-      "Moduły.md"
+      "Konfiguracja.md",
+      "Konfiguracja:-config.py.md",
+      "Moduły.md",
+      "Moduły:-activity_map.md"
     ]
   },
   "separator": ":-",
