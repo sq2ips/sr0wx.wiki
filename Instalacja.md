@@ -24,7 +24,7 @@ Przed instalacją samego programu należy zainstalować system Linux. Jeżeli sy
 
 W przypadku Raspberry Pi najlepiej skorzystać z Imagera aby wgrać system na kartę SD, można to zrobić tak, aby nie było potrzeby podłączanie ekranu czy klawiatury czyli aby do urządzenia łączyć się zdalnie za pomocą ssh, jak to zrobić dobrze opisane jest [tutaj](https://medium.com/@bezzam/setting-up-a-raspberry-pi-without-a-monitor-headless-9a3c2337f329). Są jednak drobne zastrzeżenia, przy wybieraniu systemu zdecydowanie polecam wersję  Raspberry Pi OS Lite, czyli taką bez interfejsu graficznego, gdyż nie będzie on potrzebny.
 Po ustawieniu hasła WIFI (chyba, że jest opcja podłączenia kabla sieciowego), hasła użytkownika, strefy czasowej itp. można wgrać obraz na kartę.
-Teraz można przejść tutaj [e](Instalacja#Połączenie po SSH)
+Teraz można przejść do **Połączenie po SSH**
 ***
 ### Inny komputer
 
