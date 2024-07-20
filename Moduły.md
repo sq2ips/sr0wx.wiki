@@ -1,7 +1,7 @@
 # Moduły
 Moduły danych to poszczególne programy znajdujące się w katalogu modules/ pobierające konkretną informację ze źródła, zazwyczaj internetowego, przetwarzające ją i zwracające komunikat jako listę sampli do odtworzenia. Każdy plik modułu zawiera klasę będącą klasą podrzędną klasy `SR0WXModule`, musi zawierać ona także funkcję `get_data()`, poprzez konstruktor przekazywany jest jej moduł językowy (TODO) oraz jej parametry konfiguracyjne takie jak adres url. Klasa ta jest konstruowana przez plik config.py (TODO) a potem importowana przez rdzeń, który uruchamia funkcję `get_data()` i dalej przetwarza otrzymany komunikat.
 # format zwrotny
-Funkcja get_data() zwraca komunikat w formie hasha:
+Funkcja `get_data()` zwraca komunikat w formie hasha:
 ```python
 {
    "message":wiadomość,
