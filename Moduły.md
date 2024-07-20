@@ -1,6 +1,6 @@
 # Moduły
 Moduły danych to poszczególne programy znajdujące się w katalogu modules/ pobierające konkretną informację ze źródła, zazwyczaj internetowego, przetwarzające ją i zwracające komunikat jako listę sampli do odtworzenia. Każdy plik modułu zawiera klasę będącą klasą podrzędną klasy `SR0WXModule`, musi zawierać ona także funkcję `get_data()`, poprzez konstruktor przekazywany jest jej moduł językowy (TODO) oraz jej parametry konfiguracyjne takie jak adres url. Klasa ta jest konstruowana przez plik config.py (TODO) a potem importowana przez rdzeń, który uruchamia funkcję `get_data()` i dalej przetwarza otrzymany komunikat.
-# format zwrotny
+# Format zwracany
 Funkcja `get_data()` zwraca komunikat w formie hasha:
 ```python
 {
@@ -9,9 +9,23 @@ Funkcja `get_data()` zwraca komunikat w formie hasha:
 }
 ```
 gdzie message to komunikat wygenerowany przez moduł a source to źródło danych np. IMGW, które jest odtwarzane na końcu komunikatu o ile zostanie ustawiony parametr `read_sources_msg` w pliku `config.py` (TODO).
+Komunikat nie jest jednak zwracany za pomocą funkcji return tak jak to było w oryginalnym programie a do tego celu wykorzystuje się funkcję `Pipe` z biblioteki `multiprocessing`. funkcja get_data() jako parametr otrzymuje od rdzenia (TODO) `connection` do którego funkcja zwraca hash komunikatu. Jeżeli moduł wygeneruje błąd zostanie on przechwycony przez sekwencję try, catche w funkcji get_data(). Tak wygląda schemat funkcji `get_data()`:
+```python
+def get_data(self_connection):
+   try:
+      # tutaj wykonuje się kod i generuje się komunikat w zmiennej message
+      connection.send({
+         "message":message,
+         "source":"source"
+      })
+   except Exception as e:
+     self.__logger.exception(COLOR_FAIL + "Exception when running %s: %s" + COLOR_ENDC, str(self), e)
+     connection.send(dict())
+```
+W pliku `conifg.py` (TODO) ustawia się też które moduły mają być użyte za pomocą listy `modules`.
 
 # Nazewnictwo
-Przyjeło się, że nazwy modułów składają się z dwóch części nazwy i autora. W projekcie znajdują się na razie moduły autorstwa sq9atk i sq2ips.
+Przyjeło się, że nazwy modułów składają się z dwóch części: nazwy i autora. W projekcie znajdują się na razie moduły autorstwa sq9atk i sq2ips.
 Nazwa pliku modułu jest pisana małymi literami z `_` jako spacjami np. `time_sq2ips.py`, nazwa klasy modułu używa dużych liter bez spacji np. `TimeSq2ips` natomiast instancje klas w pliku `config.py` (TODO) nazywa się tylko małymi literami np. `timesq2ips`.
 
 # Przykład
@@ -25,7 +39,7 @@ jego funkcja `get_data()` sprawdza czas używając biblioteki datetime, np. 12:0
 }
 ```
 
-lista wszystkich modułów:
+lista wszystkich modułów (TODO):
 - activity_map
 - time_sq2ips
 - meteoalert_sq2ips
