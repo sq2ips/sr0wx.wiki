@@ -40,7 +40,7 @@ jego funkcja `get_data()` sprawdza czas używając biblioteki datetime, np. 12:0
 ```
 
 lista wszystkich modułów (TODO):
-- activity_map
+- [activity_map](Moduły%3A-activity_map)
 - time_sq2ips
 - meteoalert_sq2ips
 - meteostation_sq2ips
