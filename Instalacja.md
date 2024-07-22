@@ -98,6 +98,20 @@ Następnie potrzebne narzędzia i programy
 ```bash
 sudo apt install git ffmpeg python3 python3-pip nano
 ```
+
+## Pobieranie projektu
+Teraz należy w przejść do katalogu, w którym ma być zainstalowany projekt, może być to np katalog domowy. będą tu dwa katalogi: `sr0wx/` czyli sam program oraz `logs/` czyli logi programu.
+
+Następnie należy sklonować repozytorium:
+```bash
+git clone https://github.com/sq2ips/sr0wx.git
+```
+
+Wejść do niego
+```bash
+cd sr0wx
+```
+
 ## Biblioteki pythona
 
 Dalej należy sprawdzić czy apt zarządza bibliotekami pythona:
