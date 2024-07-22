@@ -80,8 +80,35 @@ wyświetli się tekst, podobny do tego:\
 W linijce z początkiem default na końcu jest adres ip, w tym przypadku 192.168.8.103.
 
 ## Połączenie po SSH
-Teraz gdy system jest zainstalowany są dwie opcje, można albo całą konfiguracje przeprowadzić poprzez ekran i klawiaturę podłączoną do komputera albo skorzystać z ssh i połączenia zdalnego.
+Teraz gdy system jest zainstalowany są dwie opcje, można albo całą konfiguracje przeprowadzić poprzez ekran i klawiaturę podłączoną do komputera albo skorzystać z ssh i połączenia zdalnego. Tutaj opiszę jak zrobić to z użyciem ssh, użycie konsoli na komputerze jest analogiczne. Do konsoli w przypadku braku interfejsu graficznego można się dostać tak jak w punkcie Po instalacji.
 
-W przypadku 
+Aby połączyć się przez ssh na komputerze z Windowsem można użyć [PyTTY](https://www.putty.org/), albo komendy ssh w cmd. W przypadku Linuxa można użyć komendy ssh. W przypadku Raspberry Pi można użyć nazwy hosta ustawionej w konfiguracji Imagera, domyślnie *raspberrypi.local*. W przypadku innego komputera należy skożystać z uzywkanego w punkcie **konfiguracja ssh** adresu ip. W PuTTY po wpisaniu adresu i portu 22, po upewnieniu się, że zaznaczone jest SSH można wybrać Open. Otworzy się okno konsoli, w którym należy wpisać skonfigurowaną wcześniej nazwę użytkownika i hasło. Jeżeli wszystko zadziałało powinien pokazać się komunikat powitalny a następnie zielony prompt.
 
-Teraz trzeba się połączyć przez ssh, aby to zrobić w komputerze z Windowsem można użyć [PyTTY](https://www.putty.org/), albo komendy ssh w cmd. W przypadku Linuxa można użyć komendy ssh. Można użyć nazwy hosta ustawionej w konfiguracji, domyślnie *raspberrypi.local*. W PuTTY po wpisaniu adresu i portu 22, po upewnieniu się, że zaznaczone jest SSH można wybrać Open. Otworzy się okno konsoli, w którym należy wpisać nazwę urzytkownika i hasło z konfiguracji. Jeżeli wszystko zadziałało powinien pokazać się komunikat powitalny a następnie zielony prompt.
+# Instalacja projektu
+
+## Potrzebne pakiety
+Przed instalacją projektu należy zainstalować potrzebne pakiety, głównie interpreter python i jego biblioteki.
+
+Najpierw należy wykonać aktualizację:
+```bash
+sudo apt update && sudo apt upgrade
+```
+
+Następnie potrzebne narzędzia i programy
+```bash
+sudo apt install git ffmpeg python3 python3-pip nano
+```
+## Biblioteki pythona
+
+Dalej należy sprawdzić czy apt zarządza bibliotekami pythona:
+```
+pip3 install --upgrade pip
+```
+
+Jeżeli komenda zwróci błąd "error: externally-managed-environment" należy zainstalować biblioteki z apt:
+- ```sudo apt install python3-socketio python3-socketio-client python3-websocket python3-websockets python3-urllib3 python3-tqdm python3-tz python3-ephem python3-bs4 python3-pil python3-serial python3-numpy python3-pygame python3-importlib-metadata python3-dotenv```
+- W przypadku używania Raspberry Pi i potrzeby użycia PTT przez GPIO należy zainstalować też: ```sudo apt install python3-rpi.gpio```
+
+Jeżeli nie:
+- Należy zainstalować potrzebne biblioteki z pliku za pomocą pip: ```pip3 install -r requirements.txt```
+- lub w przypadku używania Raspberry Pi i potrzeby użycia PTT przez GPIO: ```pip3 install -r requirements-rpi.txt```
