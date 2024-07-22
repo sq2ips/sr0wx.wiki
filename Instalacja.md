@@ -14,7 +14,7 @@ Uruchamianie nadajnika w zależności od konkretnego urządzenia zazwyczaj sprow
 ## Przed rozpoczęciem
 Na wstępie zaznaczam, że instalacji programu jak i jego konfiguracja nie jest graficzna, trzeba operować w konsoli ale nie jest to trudne, a tutaj postaram się opisać instrukcję krok po kroku. W przypadku problemów polecam w pierwszej kolejności skorzystać z wyszukiwarki internetowej, a jeżeli to nie pomoże zawsze można napisać do mnie.
 
-# Instalacja
+# Instalacja i konfiguracja systemu Linux
 Cała instalacja jak i praca może odbyć się w konsoli, tak jest prościej i interfejs graficzny nie będzie konsumował dodatkowych zasobów.
 
 ## Instalacja systemu i dostęp do konsoli
