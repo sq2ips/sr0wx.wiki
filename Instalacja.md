@@ -100,7 +100,7 @@ sudo apt install git ffmpeg python3 python3-pip nano
 ```
 
 ## Pobieranie projektu
-Teraz należy w przejść do katalogu, w którym ma być zainstalowany projekt, może być to np katalog domowy. będą tu dwa katalogi: `sr0wx/` czyli sam program oraz `logs/` czyli logi programu.
+Teraz należy przejść do katalogu, w którym ma być zainstalowany projekt, może być to np katalog domowy. będą tu dwa katalogi: `sr0wx/` czyli sam program oraz `logs/` czyli logi programu.
 
 Następnie należy sklonować repozytorium:
 ```bash
