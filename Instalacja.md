@@ -176,3 +176,7 @@ Następnie zostaną załadowane do pamięci sample oraz zacznie się ich odtwarz
 Teraz w głośniku powinno być słychać komunikat, gdy ten się skończy zostanie wyświetlony komunikat:
 
 ![2024-08-03_17-02](https://github.com/user-attachments/assets/fcc19227-6969-4ae0-8d6c-b418ec7deb75)
+
+Następnie program skończy działanie.
+
+# Konfiguracja
