@@ -179,4 +179,4 @@ Teraz w głośniku powinno być słychać komunikat, gdy ten się skończy zosta
 
 Następnie program skończy działanie.
 
-# Konfiguracja
+# [Konfiguracja](Konfiguracja)
