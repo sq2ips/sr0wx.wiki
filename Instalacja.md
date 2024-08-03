@@ -107,9 +107,20 @@ Następnie należy sklonować repozytorium:
 git clone https://github.com/sq2ips/sr0wx.git
 ```
 
-Wejść do niego
+utworzyć katalog logów:
+```bash
+mkdir -p logs/pogoda/
+```
+ustawienia nazw katalogów logów można zmienić tak (TODO).
+
+Teraz należy wejść do wcześniej sklonowanego repozytorium:
 ```bash
 cd sr0wx
+```
+
+następnie pobrać pod-moduły:
+```bash
+git submodule update --init --recursive
 ```
 
 ## Biblioteki pythona
@@ -120,9 +131,40 @@ pip3 install --upgrade pip
 ```
 
 Jeżeli komenda zwróci błąd "error: externally-managed-environment" należy zainstalować biblioteki z apt:
-- ```sudo apt install python3-socketio python3-socketio-client python3-websocket python3-websockets python3-urllib3 python3-tqdm python3-tz python3-ephem python3-bs4 python3-pil python3-serial python3-numpy python3-pygame python3-importlib-metadata python3-dotenv```
+- ```sudo apt install python3-socketio python3-socketio-client python3-websocket python3-websockets python3-urllib3 python3-tqdm python3-tz python3-ephem python3-bs4 python3-pil python3-serial python3-numpy python3-pygame python3-importlib-metadata python3-dotenv python3-coloredlogs```
 - W przypadku używania Raspberry Pi i potrzeby użycia PTT przez GPIO należy zainstalować też: ```sudo apt install python3-rpi.gpio```
 
 Jeżeli nie:
 - Należy zainstalować potrzebne biblioteki z pliku za pomocą pip: ```pip3 install -r requirements.txt```
 - lub w przypadku używania Raspberry Pi i potrzeby użycia PTT przez GPIO: ```pip3 install -r requirements-rpi.txt```
+
+## .env
+
+Do uruchomienia programu potrzebny jest plik .env, w którym znajduje się część konfiguracji, głównie klucze API, można skopiować przykładowy plik komendą:
+```bash
+cp .env.example .env
+```
+
+## pierwsze uruchomienie
+
+Teraz program jest gotowy do testowego uruchomienia, można je wykonać komendą:
+
+```bash
+python3 sr0wx.py
+```
+
+Jeżeli wszystko zostało zainstalowane poprawnie na początku powinien pojawić się taki komunikat:
+![2024-08-03_16-51](https://github.com/user-attachments/assets/aea17842-25ed-44b8-bcf9-6ca88cd48f21)
+Oznacza on, że program został uruchomiony, plik konfiguracyjny i moduły zaimportowane i, że rozpocznie się uruchamianie modułów.
+
+Dalej zaczną się uruchamiać moduły, parametr multiprocessing (TODO) powoduje, że uruchomią się wszystkie na raz.
+![2024-08-03_16-55](https://github.com/user-attachments/assets/94bab910-f495-4f12-97ac-44fbba6924d6)
+
+Dalej będzie widać jak wszystkie moduły pobierają i przetwarzają dane a gdy skończą wyświetli się taka informacja:
+![2024-08-03_16-57](https://github.com/user-attachments/assets/64d6de4a-ce10-4384-b331-471e35600876)
+Oznacza ona, które moduły zostały uruchomione poprawnie, a które nie, tutaj widać, że dwa moduły zwróciły błąd, ponieważ nie zostały jeszcze ustawione klucze API w pliku .env. Po nieudanym uruchomieniu jest uruchamiany moduł awaryjny, sygnalizowany napisem `auxilary:`.
+
+Następnie zostaną załadowane do pamięci sample oraz zacznie się ich odtwarzanie:
+![2024-08-03_17-01](https://github.com/user-attachments/assets/e22db60a-88df-4353-8f6e-4e58332e38d7)
+Teraz w głośniku powinno być słychać komunikat, gdy ten się skończy zostanie wyświetlony komunikat:
+![2024-08-03_17-02](https://github.com/user-attachments/assets/fcc19227-6969-4ae0-8d6c-b418ec7deb75)
