@@ -28,3 +28,24 @@ Parametr | typ | funkcja
 `audioPath` | string | plik, do którego zostanie zapisany komunikat
 `data_sources_error_message` | list | lista określająca sample informujące o braku połączenia z internetem
 `read_source_msg` | bool | W przypadku włączenia odczytuje na końcu komunikatu wszystkie źródła danych uruchomionych modułów
+
+## Moduły
+### Konfiguracja modułów
+konfiguracja modułu składa się z dwóch elementów: zaimportowania modułu z pliku, np.:
+```python
+from time_sq2ips import TimeSq2ips
+```
+a następnie z utworzenia instancji klasy wraz z konfiguracją np.:
+```python
+timesq2ips = TimeSq2ips(
+    language=lang, start_message=[" _ ", "raport_meteorologiczny", "z_godziny"]
+)
+```
+opis dokładnych parametrów znajduje się w opisie konkretnego modułu.
+
+### Listy modułów
+Po inicjalizacji i konfiguracji wszystkich modułów znajdują się 4 objekty:
+- `modules_all` - lista wyszystkich modułów, używana w przypadku parametrów uruchamiania (TODO)
+- `modules` - lista modułów, które zostaną użyte w przypadku normalnego uruchomienia
+- `modules_offline` - lista modułów, które zostaną użyte gdy nie będzie połączenia z internetem
+- `aux_modules` - dict, mówiący jakie moduły uruchomić zastępczo za inne, np. `meteoyrsq2ips: openweathersq9atk` mówi, że gdy moduł `meteoyrsq2ips` nie będzie działać zamiast niego ma zostać uruchomiony moduł `openweathersq9atk`
