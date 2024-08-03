@@ -1,4 +1,3 @@
-# UWAGA, instrukcja jest jeszcze niedokończona
 # Wstęp
 ## Język programu i system operacyjny
 Program jest napisany w całości w języku python w wersji 3, jest to język interpretowany, więc ten program w teorii powinien działać na każdym systemie operacyjnym, który posiada interpreter pythona. W praktyce jednak jest on dedykowany na Linux'a, i na tym systemie jest też testowany i tylko dla niego jest instrukcja instalacji. Windows nie za bardzo nadaje się do takiej stacji automatycznej, szczególnie, jeżeli ma ona działać 24/7.
@@ -179,4 +178,4 @@ Teraz w głośniku powinno być słychać komunikat, gdy ten się skończy zosta
 
 Następnie program skończy działanie.
 
-# [Konfiguracja](Konfiguracja)
+# Następnie można przejść do [Konfiguracji](Konfiguracja)
