@@ -20,7 +20,7 @@ Aby bezobsługowa stacja automatyczna mogła nadawać na paśmie amatorskim, na 
 
 # Pierwsze kroki
 Aby postawić własną stację pogodową należy w pierwszej kolejności:
-- znaleźć komputer z Linuxem następnie [pobrać i zainstalować](Instalacja) ten projekt,
-- [skonfigurować program](./Konfiguracja)
+- znaleźć komputer z Linuxem, następnie [pobrać i zainstalować](Instalacja) ten projekt,
+- [skonfigurować](./Konfiguracja)
 - opcjonalnie skonfigurować cron (TODO) aby program uruchamiał się automatycznie,
 - podłączyć radio (TODO)
