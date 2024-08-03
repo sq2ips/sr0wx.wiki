@@ -18,3 +18,13 @@ Parametr | typ | funkcja
 `serial_baud_rate` | int | baudrate portu szeregowego
 `serial_signal` | string | sygnał używany do uruchomienia PTT, wspierane opcje to `DTR` lub `DTR`
 `rpi_pin` | string | pi używany do załączania PTT w przypadku Raspberry Pi, w przypadku `None` PTT przez GPIO jest wyłączone
+`multi_processing` | bool | Wieloprocesowość modułów, wszystkie uruchamiają się jednocześnie
+`lang_name` | string | nazwa modułu językowego, domyślnie `pl_google` odpowiadająca nazwie katalogu
+`clockTick` | int | ustawia parametr funkcji pygame.time.Clock().tick(), w głównej pętli odtwarzania. Parametr ustawia ile razy w ciągu sekundy jest sprawdzane jest czy sampel skończył się odtwarzać
+`timeDelay` | int | ustawia ile milisekund należy odczekać między kolejnymi samplami
+`delayValue` | int | ustala ile trwa przerwa w przypadku sampla `_`
+`showSamples` | bool | w przypadku uruchomienia wyświetla nazwy sampli podczas odtwarzania
+`saveAudio` | bool | uruchamia zapis komunikatu do pliku audio
+`audioPath` | string | plik, do którego zostanie zapisany komunikat
+`data_sources_error_message` | list | lista określająca sample informujące o braku połączenia z internetem
+`read_source_msg` | bool | W przypadku włączenia odczytuje na końcu komunikatu wszystkie źródła danych uruchomionych modułów
