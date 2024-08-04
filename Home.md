@@ -1,6 +1,6 @@
 # **Dokumentacja jest w budowie i brakuje jej większości treści.**
 # Home
-Oto dokumentacja mojej wersji projektu **sr0wx** czyli automatycznej radioamatorskiej stacji pogodowej, postaram się tutaj zawrzeć informację na temat tego [czym jest ten projekt](Wprowadzenie), [jak działa](Działanie), [jak go zainstalować](Instalacja) i [skonfigurować](Konfiguracja) oraz dokładny opis wszystkich modułów i instrukcja jak pisać własne.\
+Oto dokumentacja mojej wersji projektu **sr0wx** czyli automatycznej radioamatorskiej stacji pogodowej, postaram się tutaj zawrzeć informację na temat tego [czym jest ten projekt](Wprowadzenie), [jak działa](Działanie), [jak go zainstalować](Instalacja) i [skonfigurować](Konfiguracja) oraz dokładny opis wszystkich modułów i instrukcja jak pisać własne.
 
 # Jak zacząć
 Sprawdź [wprowadzenie](Wprowadzenie)
