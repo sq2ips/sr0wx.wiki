@@ -38,10 +38,11 @@ from time_sq2ips import TimeSq2ips
 a następnie z utworzenia instancji klasy wraz z konfiguracją np.:
 ```python
 timesq2ips = TimeSq2ips(
-    language=lang, start_message=[" _ ", "raport_meteorologiczny", "z_godziny"]
+    language=lang,
+    start_message=[" _ ", "raport_meteorologiczny", "z_godziny"]
 )
 ```
-opis dokładnych parametrów znajduje się w opisie konkretnego modułu.
+opis dokładnych parametrów znajduje się w opisie konkretnego modułu, ich lista jest [tutaj](./Modu%C5%82y#lista-wszystkich-modu%C5%82%C3%B3w)
 
 ### Listy modułów
 Po inicjalizacji i konfiguracji wszystkich modułów znajdują się 4 objekty:
