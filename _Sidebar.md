@@ -4,6 +4,7 @@
   * [Instalacja](./Instalacja)
   * [Konfiguracja](./Konfiguracja)
     * [config.py](./Konfiguracja%3A-config.py)
+    * [.env](./Konfiguracja%3A-.env)
   * [Moduły](./Moduły)
     * [activity_map](./Moduły%3A-activity_map)
 
