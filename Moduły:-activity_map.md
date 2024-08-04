@@ -4,3 +4,8 @@ Parametry konfiguracji modułu:
 - `service_url` - storna, na którą mają być wysłane dane
 - `callsign` - znak stacji (ustawiany w pliku .env)()
 - `lattitude` - szerokość geograficzna markera (ustawiany w pliku .env)()
+- `longitude` - długość geograficzna markera (ustawiany w pliku .env)()
+- `above_sea_level` - wysokość na poziomem morza (w metrach)
+- `above_ground_level` - wysokość nad poziomem gruntu (w metrach)
+- `station_range` - promień zasięgu (w kilometrach)
+- `additional_info` - dodatkowe informacje wysyłane na mapę (ustawiane w pliku .env)()
