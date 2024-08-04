@@ -1,5 +1,23 @@
 # Moduły
-Moduły danych to poszczególne programy znajdujące się w katalogu modules/ pobierające konkretną informację ze źródła, zazwyczaj internetowego, przetwarzające ją i zwracające komunikat jako listę sampli do odtworzenia. Każdy plik modułu zawiera klasę będącą klasą podrzędną klasy `SR0WXModule`, musi zawierać ona także funkcję `get_data()`, poprzez konstruktor przekazywany jest jej moduł językowy (TODO) oraz jej parametry konfiguracyjne takie jak adres url. Klasa ta jest konstruowana przez plik config.py (TODO) a potem importowana przez rdzeń, który uruchamia funkcję `get_data()` i dalej przetwarza otrzymany komunikat.
+Moduły danych to poszczególne programy znajdujące się w katalogu modules/ pobierające konkretną informację ze źródła, zazwyczaj internetowego, przetwarzające ją i zwracające komunikat jako listę sampli do odtworzenia. Każdy plik modułu zawiera klasę będącą klasą podrzędną klasy `SR0WXModule`, musi zawierać ona także funkcję `get_data()`, poprzez konstruktor przekazywany jest jej moduł językowy (TODO) oraz jej parametry konfiguracyjne takie jak adres URL. Odbywa się to przez plik config tak jak widać tutaj:
+```python
+# ----------------
+# meteoalert_sq2ips
+# ----------------
+from meteoalert_sq2ips import MeteoAlertSq2ips
+meteoalertsq2ips = MeteoAlertSq2ips(
+    language=lang,
+    service_url="https://meteo.imgw.pl/api/meteo/messages/v1/",
+    city_id=["2262"],  # Gdynia
+    # start_message="ostrzezenia_meteorologiczne_i_hydrologiczne_imgw",
+    start_message="",
+    hydronames=["W_G_6_PM", "Z_G_22_PM"],  # Gdynia i bałtyk
+    short_validity=True,
+)
+```
+Jest to inicjalizacja modułu `meteoalert_sq2ips`, przekazywany jest mu parametr `language`, czyli instancja modułu językowego (TODO), `service_url` czyli adres, z którego są pobierane dane, city_id czyli id miasta i inne.
+
+Klasa jest konstruowana przez plik config.py (TODO) a potem importowana przez rdzeń, który uruchamia funkcję `get_data()` i dalej przetwarza otrzymany komunikat.
 # Format zwracany
 Funkcja `get_data()` zwraca komunikat w formie hasha:
 ```python
