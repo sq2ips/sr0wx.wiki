@@ -7,7 +7,7 @@ Tutaj składowana jest konfiguracja rdzenia
 ### Logger
 Konfiguracja loggera składa się ze zmiennej `dict_log_config`, która zawiera konfigurację loggera w postaci hasha, która jest czytana przez funkcję `logging.config.dictConfig` w funkcji `setup_logging` w pliku `sr0wx.py`.
 ### .env
-W tej sekcji nie ustawia się żadnych parametrów, importuje ona je natomiast z pliku .env (TODO)
+W tej sekcji nie ustawia się żadnych parametrów, importuje ona je natomiast z pliku [`.env`](./Konfiguracja:-.env)
 ### Konfiguracja ogólna
 Tutaj znajduje się główna konfiguracja rdzenia, tutaj jest lista parametrów wraz z ich znaczeniem:
 Parametr | typ | funkcja
