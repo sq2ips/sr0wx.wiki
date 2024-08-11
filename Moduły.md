@@ -73,7 +73,7 @@ jego funkcja `get_data()` sprawdza czas używając biblioteki datetime, np. 12:0
 - spaceweather_sq2ips - informacje o pogodzie kosmicznej
 - geo_magnetic_sq9atk - informacje o zaburzeniach geomagnetycznych z meteofor.pl
 - propagation_sq9atk - informacje o propagacji
-- propagation_sq2ips - informacje o propagacji z hamqsl.com
+- propagation_sq2ips - informacje o propagacji z <hamqsl.com>
 - vhf_tropo_sq9atk - informacje o propagacji troposferycznej z [dxinfocentre](https://www.dxinfocentre.com/tropo_eur.html)
 - radioactive_sq9atk - informacje o poziomie promieniowania jonizującego z [Radioactive@Home](http://radioactiveathome.org/pl/)
 - radioactive_sq2ips - informacje o poziomie promieniowania jonizującego z [Państwowej Agencji Atomistyki](https://monitoring.paa.gov.pl/maps-portal/)
