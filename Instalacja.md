@@ -93,7 +93,12 @@ Najpierw należy wykonać aktualizację:
 sudo apt update && sudo apt upgrade
 ```
 
-Następnie potrzebne narzędzia i programy
+Teraz warto usunąć ewentualne pozostałości po pythonie w wersji 2:
+```bash
+sudo apt purge -y python2.7-minimal
+```
+
+Następnie instalacja potrzebnych narzędzia i programów:
 ```bash
 sudo apt install git ffmpeg python3 python3-pip nano
 ```
