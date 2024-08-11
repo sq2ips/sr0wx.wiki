@@ -57,25 +57,26 @@ jego funkcja `get_data()` sprawdza czas używając biblioteki datetime, np. 12:0
 }
 ```
 
-# lista wszystkich modułów
-- [activity_map](Moduły%3A-activity_map)
-- time_sq2ips
-- meteoalert_sq2ips
-- meteostation_sq2ips
-- meteo_yr_sq2ips
-- openweather_sq9atk
-- meteo_sq9atk
-- imgw_podest_sq2ips
-- air_pollution_sq9atk
-- airly_sq9atk
-- fires_sq2ips
-- spaceweather_sq2ips
-- geo_magnetic_sq9atk
-- propagation_sq9atk
-- propagation_sq2ips
-- vhf_tropo_sq9atk
-- radioactive_sq2ips
-- radioactive_sq9atk
-- calendar_sq2ips
-- calendar_sq9atk
-- baltyk_sq2ips
+# Lista wszystkich modułów
+- [activity_map](Moduły%3A-activity_map) - moduł wysyłający marker na mapę wx.ostol.pl
+- time_sq2ips - prosty moduł podający godzinę
+- meteoalert_sq2ips - ostrzeżenia meteorologiczne IMGW z meteo.imgw.pl
+- antistorm_sq2ips - radar pogodowy z antistorm.eu
+- meteostation_sq2ips - dane ze stacji meteo przez UDP
+- meteo_yr_sq2ips - dane pogodowe z yr.no
+- openweather_sq9atk - dane pogodowe z [OpenWeatherMap](https://openweathermap.org/)
+- meteo_sq9atk - Pogoda z pogoda.onet.pl
+- imgw_podest_sq2ips - dane z wodowskazów o przekroczeniach stanów rzek z hydro.imgw.pl
+- air_pollution_sq9atk - zanieczyszczenia powietrza z [GIOŚ](https://powietrze.gios.gov.pl/pjp/maps/measuringstation)
+- airly_sq9atk - zanieczyszczenia powietrza z [Airly](https://airly.org/)
+- fires_sq2ips - informacja o stopniu zagrożenia pożarowego lasów z [TRAX elektronik](https://www.traxelektronik.pl/pogoda/las/)
+- spaceweather_sq2ips - informacje o pogodzie kosmicznej
+- geo_magnetic_sq9atk - informacje o zaburzeniach geomagnetycznych z meteofor.pl
+- propagation_sq9atk - informacje o propagacji
+- propagation_sq2ips - informacje o propagacji z hamqsl.com
+- vhf_tropo_sq9atk - informacje o propagacji troposferycznej z [dxinfocentre](https://www.dxinfocentre.com/tropo_eur.html)
+- radioactive_sq9atk - informacje o poziomie promieniowania jonizującego z [Radioactive@Home](http://radioactiveathome.org/pl/)
+- radioactive_sq2ips - informacje o poziomie promieniowania jonizującego z [Państwowej Agencji Atomistyki](https://monitoring.paa.gov.pl/maps-portal/)
+- calendar_sq9atk - dane o wschodzie i zachodzie słońca z calendar.zoznam.sk
+- calendar_sq2ips - dane o wschodzie i zachodzie słońca wyliczane offline z użyciem biblioteki ephem
+- baltyk_sq2ips - moduł uruchamiany osobna z pliku konfiguracyjnego config_baltyk.py podający prognozę na obszary bałtyku z baltyk.imgw.pl
