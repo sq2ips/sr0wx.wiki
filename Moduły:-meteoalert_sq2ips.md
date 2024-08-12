@@ -1,1 +1,1 @@
-[`meteoalert_sq2ips`](../modules/meteoalert_sq2ips)
+[`meteoalert_sq2ips`](../modules/meteoalert_sq2ips.py)
