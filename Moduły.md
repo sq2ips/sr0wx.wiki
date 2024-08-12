@@ -59,8 +59,8 @@ jego funkcja `get_data()` sprawdza czas używając biblioteki datetime, np. 12:0
 
 # Lista wszystkich modułów
 - [activity_map](Moduły%3A-activity_map) - moduł wysyłający marker na mapę [wx.vhf.com.pl](https://wx.vhf.com.pl/)
-- time_sq2ips - prosty moduł podający godzinę
-- meteoalert_sq2ips - ostrzeżenia meteorologiczne IMGW z meteo.imgw.pl
+- [time_sq2ips](Moduły%3A-time_sq2ips) - prosty moduł podający godzinę
+- [meteoalert_sq2ips](Moduły%3A-meteoalert_sq2ips) - ostrzeżenia meteorologiczne IMGW z meteo.imgw.pl
 - antistorm_sq2ips - radar pogodowy z [antistorm.eu](https://antistorm.eu/)
 - meteostation_sq2ips - dane ze stacji meteo przez UDP
 - meteo_yr_sq2ips - dane pogodowe z [yr.no](https://www.yr.no/)
