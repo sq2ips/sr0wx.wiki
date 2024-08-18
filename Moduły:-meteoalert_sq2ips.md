@@ -8,5 +8,5 @@ Moduł [`meteoalert_sq2ips`](../blob/master/modules/meteoalert_sq2ips.py) pobier
 - `short_validity` - parametr ustawiający sposób wymowy daty ważności ostrzeżenia
 
 # Konfiguracja regionu
-Aby ustawić region ostrzeżeń meteo należy znaleźć id miasta/powiatu, można to zrobić przy użyciu skryptu meteoalert_getid.py (TODO).
-Aby ustawić region ostrzeżeń hydro należy znaleźć id zlewni, można to zrobić przy użyciu skryptu meteoalert_hydro_getid.py (TODO).
+Aby ustawić region ostrzeżeń meteo należy znaleźć id miasta/powiatu, można to zrobić przy użyciu skryptu `meteoalert_getid.py` (TODO).
+Aby ustawić region ostrzeżeń hydro należy znaleźć id zlewni, można to zrobić przy użyciu skryptu `meteoalert_hydro_getid.py` (TODO).
