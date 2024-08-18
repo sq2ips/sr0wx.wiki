@@ -1,0 +1,1 @@
+Moduł [`imgw_podest_sq2ips`](../blob/master/modules/imgw_podest_sq2ips.py) pobiera dane o przekroczeniach stanów rzek z [hydro.imgw.pl](https://hydro.imgw.pl/). Obsługiwane stany rzek to stany ostrzegawcze, stany alarmowe oraz stany poniżej minimum okresowego. Dane dotyczą pojedynczych wodowskazów lub takich z poszczegulnych [zlewni](https://pl.wikipedia.org/wiki/Zlewnia).
