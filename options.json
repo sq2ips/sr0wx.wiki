@@ -9,12 +9,11 @@
     "order": [
       "Home.md",
       "Wprowadzenie.md",
-      "Działanie.md",
       "Instalacja.md",
       "Konfiguracja.md",
       "Moduły.md",
-      "Moduł-językowy.md",
-      "Skrypty.md"
+      "Skrypty.md",
+      "Moduł-językowy.md"
     ]
   },
   "separator": ":-",
