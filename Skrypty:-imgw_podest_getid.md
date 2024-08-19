@@ -14,4 +14,4 @@ Aby wygenerować id zlewni należy użyć parametru `-z`:
 python3 imgw_podest_sq2ips.py -z "nazwa miasta"
 ```
 Program zwróci w każdej linii kolejną znalezioną zlewnie w formacie: Nazwa miasta, nazwa powiatu, nazwa zlewni, id zlewni.
-Id zlewni należy wpisać do listy `zlewnie` w konfiguracji modułu [imgw_podest_sq2ips](./Modu%C5%82y:-imgw_podest_sq2ips#parametry-konfiguracji), może być ich wiele. Domyślnie są tam zlewnie dla Gdyni, można je usunąć.
+Id zlewni należy wpisać do listy `zlewnie` w [konfiguracji modułu imgw_podest_sq2ips](./Modu%C5%82y:-imgw_podest_sq2ips#parametry-konfiguracji), może być ich wiele. Domyślnie są tam zlewnie dla Gdyni, można je usunąć.
