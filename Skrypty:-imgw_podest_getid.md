@@ -1,1 +1,1 @@
-TODO
+Skrypt [`imgw_podest_getid`](../blob/master/scripts/imgw_podest_getid.py)
