@@ -9,9 +9,9 @@ python3 imgw_podest_sq2ips.py -h
 # Wygenerowanie id
 Parametry konfiguracji obejmują zlewnie i wodowskazy. Można podać je jednocześnie, program pobiera dane ze wszystkich wodowskazów w zlewni a następnie z poszczególnych wodowskazów.
 ## Zlewnia
-Aby wygenerować zlewnie należy użyć parametru `-z`:
+Aby wygenerować id zlewni należy użyć parametru `-z`:
 ```bash
 python3 imgw_podest_sq2ips.py -z "nazwa miasta"
 ```
 Program zwróci w każdej linii kolejną znalezioną zlewnie w formacie: Nazwa miasta, nazwa powiatu, nazwa zlewni, id zlewni.
-Id zlewni należy wpisać do listy `zlewnie` w konfiguracji modułu [imgw_podest_sq2ips](./Modu%C5%82y:-imgw_podest_sq2ips#parametry-konfiguracji), może być ich wiele.
+Id zlewni należy wpisać do listy `zlewnie` w konfiguracji modułu [imgw_podest_sq2ips](./Modu%C5%82y:-imgw_podest_sq2ips#parametry-konfiguracji), może być ich wiele. Domyślnie są tam zlewnie dla Gdyni, można je usunąć.
