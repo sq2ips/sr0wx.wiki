@@ -100,7 +100,7 @@ sudo apt purge -y python2.7-minimal
 
 Następnie instalacja potrzebnych narzędzia i programów:
 ```bash
-sudo apt install git ffmpeg python3 python3-pip nano
+sudo apt install git ffmpeg python3 python3-pip python3-virtualenv nano
 ```
 
 ## Pobieranie projektu
@@ -128,19 +128,36 @@ git submodule update --init --recursive
 ```
 
 ## Biblioteki pythona
-
-Dalej należy sprawdzić czy apt zarządza bibliotekami pythona:
+Program bazuje na wirtualny środowisku pythona, na początku należy je utwożyć:
+```bash
+python3 -m venv wxenv
 ```
-pip3 install --upgrade pip
+
+teraz je aktywować:
+```bash
+source wxenv/bin/sctive
 ```
 
-Jeżeli komenda zwróci błąd "error: externally-managed-environment" należy zainstalować biblioteki z apt:
-- ```sudo apt install python3-socketio python3-socketio-client python3-websocket python3-websockets python3-urllib3 python3-tqdm python3-tz python3-ephem python3-bs4 python3-pil python3-serial python3-numpy python3-pygame python3-importlib-metadata python3-dotenv python3-coloredlogs```
-- W przypadku używania Raspberry Pi i potrzeby użycia PTT przez GPIO należy zainstalować też: ```sudo apt install python3-rpi.gpio```
+Przed path'em w konsoli powinno wyświetlać się teraz `(wxenv)`, oznacza to, że program procuje w wirtualnym środowisku.
 
-Jeżeli nie:
-- Należy zainstalować potrzebne biblioteki z pliku za pomocą pip: ```pip3 install -r requirements.txt```
-- lub w przypadku używania Raspberry Pi i potrzeby użycia PTT przez GPIO: ```pip3 install -r requirements-rpi.txt```
+Warto najpierw zaktualizować pip:
+```bash
+pip install --upgrade pip
+```
+
+A następnie trzeba zainstalować zależności:
+
+- W przypadku zwykłego komputera:
+```
+pip install -r requirements.txt
+```
+- W przypadku Raspberry Pi:
+```
+pip install -r requirements-rpi.txt
+```
+Po chwili powinien pokazać się komunikat podobny do tego:
+![2024-08-23_11-41](https://github.com/user-attachments/assets/48bb6069-a928-42a7-b244-ea80d79f808c)
+oznacza, że wszystko zainstalowało się prawidłowo.
 
 ## .env
 
@@ -154,7 +171,7 @@ cp .env.example .env
 Teraz program jest gotowy do testowego uruchomienia, można je wykonać komendą:
 
 ```bash
-python3 sr0wx.py
+./sr0wx.py
 ```
 
 Jeżeli wszystko zostało zainstalowane poprawnie na początku powinien pojawić się taki komunikat:
