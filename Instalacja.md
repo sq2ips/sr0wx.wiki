@@ -135,7 +135,7 @@ python3 -m venv wxenv
 
 teraz je aktywować:
 ```bash
-source wxenv/bin/active
+source wxenv/bin/activate
 ```
 
 Przed path'em w konsoli powinno wyświetlać się teraz `(wxenv)`, oznacza to, że program procuje w wirtualnym środowisku.
