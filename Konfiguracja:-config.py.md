@@ -19,7 +19,10 @@ Parametr | typ | funkcja
 `serial_signal` | string | sygnał używany do uruchomienia PTT, wspierane opcje to `DTR` lub `DTR`
 `rpi_pin` | string | pi używany do załączania PTT w przypadku Raspberry Pi, w przypadku `None` PTT przez GPIO jest wyłączone
 `multi_processing` | bool | Wieloprocesowość modułów, wszystkie uruchamiają się jednocześnie
+`pool_workets` | int | Ilość równoległych procesów w przypadku multiprocessingu
+`general_timeout` | int | Limit czasu na uruchomienie wszystkich modułów
 `lang_name` | string | nazwa modułu językowego, domyślnie `pl_google` odpowiadająca nazwie katalogu
+`marginDelay` | int | czas odczekany (w milisekundach) między uruchomieniem i wyłączeniem PTT a odtwarzaniem audio
 `clockTick` | int | ustawia parametr funkcji pygame.time.Clock().tick(), w głównej pętli odtwarzania. Parametr ustawia ile razy w ciągu sekundy jest sprawdzane jest czy sampel skończył się odtwarzać
 `timeDelay` | int | ustawia ile milisekund należy odczekać między kolejnymi samplami
 `delayValue` | int | ustala ile trwa przerwa w przypadku sampla `_`
