@@ -2,11 +2,6 @@ W pliku .env składowana jest reszta konfiguracji rdzenia czyli początkowy i ko
 
 Zawartość pliku env wygląda tak:
 ```
-HELLO_MSG=_,tu_eksperymentalna_automatyczna_stacja_pogodowa,sr0wx
-GOODBYE_MSG=_,tu_sr0wx,kolejny_komunikat,_,beep2
-GOODBYE_MSG=_,beep2
-GOODBYE_MSG_BALTYK=_,tu_sr0wx,beep2
-
 AIRLY_KEY=
 OPENWEATHER_KEY=
 METEOSTATION_IP=
@@ -16,10 +11,7 @@ MAP_LON=00.0000000
 MAP_INFO="TEST"
 MAP_INFO_BALTYK="TEST"
 ```
-- `HELLO_MSG` to sample odtwarzane na początku komunikatu, aby je zmienić należy wygenerować własne sample np. znak. Oddzielane są przecinkiem.
-- `GOODBYE_MSG` - podobnie jak `HELLO_MSG` tylko na końcu komunikatu
-- `HELLO_MSG_BALTYK` - tak samo jak `HELLO_MSG` tylko w przypadku prognozy dla Bałtyku używającej pliku `config_baltyk.py`
-- `GOODBYE_MSG_BALTYK` - tak samo jak `HELLO_MSG_BALTYK` tylko na końcu komunikatu
+
 - `AIRLY_KEY` - klucz API do modułu airly_sq9atk.py()
 - `OPENWEATHER_KEY` - klucz API do modułu openweather_sq9atk.py()
 - `METEOSTATION_IP` - lista adresów IP stacji meteo do modułu meteostation_sq2ips.py()
