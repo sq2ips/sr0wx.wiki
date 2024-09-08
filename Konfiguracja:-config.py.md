@@ -29,6 +29,7 @@ Parametr | typ | funkcja
 `showSamples` | bool | w przypadku uruchomienia wyświetla nazwy sampli podczas odtwarzania
 `saveAudio` | bool | uruchamia zapis komunikatu do pliku audio
 `audioPath` | string | plik, do którego zostanie zapisany komunikat
+`check_for_updates` | bool | sprawdzanie aktualizacji na podstawie identyfikatora commit'u
 `data_sources_error_message` | list | lista określająca sample informujące o braku połączenia z internetem
 `read_source_msg` | bool | W przypadku włączenia odczytuje na końcu komunikatu wszystkie źródła danych uruchomionych modułów
 
