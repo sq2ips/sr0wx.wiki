@@ -32,6 +32,8 @@ Parametr | typ | funkcja
 `check_for_updates` | bool | sprawdzanie aktualizacji na podstawie identyfikatora commit'u
 `data_sources_error_message` | list | lista określająca sample informujące o braku połączenia z internetem
 `read_source_msg` | bool | W przypadku włączenia odczytuje na końcu komunikatu wszystkie źródła danych uruchomionych modułów
+`hello_message` | lista | lista sampli do odtworzenia przed komunikatem
+`goodbye_message` | lista sampli do odtworzenia po komunikacie
 
 ## Moduły
 ### Konfiguracja modułów
