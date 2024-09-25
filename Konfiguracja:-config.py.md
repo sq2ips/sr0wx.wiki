@@ -27,13 +27,15 @@ Parametr | typ | funkcja
 `timeDelay` | int | ustawia ile milisekund należy odczekać między kolejnymi samplami
 `delayValue` | int | ustala ile trwa przerwa w przypadku sampla `_`
 `showSamples` | bool | w przypadku uruchomienia wyświetla nazwy sampli podczas odtwarzania
+`aux_modules_inversion` | bool | inwersja modułów awaryjnych
 `saveAudio` | bool | uruchamia zapis komunikatu do pliku audio
 `audioPath` | string | plik, do którego zostanie zapisany komunikat
 `check_for_updates` | bool | sprawdzanie aktualizacji na podstawie identyfikatora commit'u
-`data_sources_error_message` | list | lista określająca sample informujące o braku połączenia z internetem
+`upstream_url` | string | url do sprawdzania aktualizacji
 `read_source_msg` | bool | W przypadku włączenia odczytuje na końcu komunikatu wszystkie źródła danych uruchomionych modułów
 `hello_message` | lista | lista sampli do odtworzenia przed komunikatem
 `goodbye_message` | lista sampli do odtworzenia po komunikacie
+`data_sources_error_message` | list | lista określająca sample informujące o braku połączenia z internetem
 
 ## Moduły
 ### Konfiguracja modułów
