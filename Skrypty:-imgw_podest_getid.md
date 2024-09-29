@@ -3,7 +3,7 @@ Skrypt [`imgw_podest_getid`](../blob/master/scripts/imgw_podest_getid.py) jest u
 # Parametry
 Listę parametrów można wyświetlić podając parametr -h:
 ```bash
-python3 imgw_podest_sq2ips.py -h
+python3 imgw_podest_getid.py -h
 ```
 
 # Wygenerowanie id
