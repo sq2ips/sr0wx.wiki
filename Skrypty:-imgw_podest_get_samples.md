@@ -1,4 +1,4 @@
-Skrypt [`imgw_podest_getsamples.py`](../blob/master/scripts/imgw_podest_getsamples.py) jest używany do generowania nazw wodowskazów i rzek do modułu [`imgw_podest_sq2ips`](./Moduły:-imgw_podest_sq2ips). Dane są pobierane z [hydro.imgw.pl](https://hydro.imgw.pl/).
+Skrypt [`imgw_podest_get_samples.py`](../blob/master/scripts/imgw_podest_get_samples.py) jest używany do generowania nazw wodowskazów i rzek do modułu [`imgw_podest_sq2ips`](./Moduły:-imgw_podest_sq2ips). Dane są pobierane z [hydro.imgw.pl](https://hydro.imgw.pl/).
 
 # Parametry
 Listę parametrów można wyświetlić podając parametr -h:
