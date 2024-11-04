@@ -11,6 +11,7 @@
     * [meteoalert_sq2ips](./Moduły%3A-meteoalert_sq2ips)
     * [time_sq2ips](./Moduły%3A-time_sq2ips)
   * [Skrypty](./Skrypty)
+    * [imgw_podest_get_samples](./Skrypty%3A-imgw_podest_get_samples)
     * [imgw_podest_getid](./Skrypty%3A-imgw_podest_getid)
   * [Moduł językowy](./Moduł-językowy)
     * [audio_generator](./Moduł-językowy%3A-audio_generator)
