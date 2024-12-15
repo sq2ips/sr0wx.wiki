@@ -27,19 +27,7 @@ Funkcja `get_data()` zwraca komunikat w formie hasha:
 }
 ```
 gdzie message to komunikat wygenerowany przez moduł a source to źródło danych np. IMGW, które jest odtwarzane na końcu komunikatu o ile zostanie ustawiony parametr `read_sources_msg` w pliku [`config.py`](./Konfiguracja%3A-config.py).
-Komunikat nie jest jednak zwracany za pomocą funkcji return tak jak to było w oryginalnym programie a do tego celu wykorzystuje się funkcję `Pipe` z biblioteki `multiprocessing`. funkcja get_data() jako parametr otrzymuje od rdzenia (TODO) `connection` do którego funkcja zwraca hash komunikatu. Jeżeli moduł wygeneruje błąd zostanie on przechwycony przez sekwencję try, catche w funkcji get_data(). Tak wygląda schemat funkcji `get_data()`:
-```python
-def get_data(self_connection):
-   try:
-      # tutaj wykonuje się kod i generuje się komunikat w zmiennej message
-      connection.send({
-         "message":message,
-         "source":"source"
-      })
-   except Exception as e:
-     self.__logger.exception(COLOR_FAIL + "Exception when running %s: %s" + COLOR_ENDC, str(self), e)
-     connection.send(dict())
-```
+
 W pliku [`config.py`](./Konfiguracja%3A-config.py) ustawia się też które moduły mają być użyte za pomocą [listy modułów](./Konfiguracja%3A-config.py#listy-modu%C5%82%C3%B3w).
 
 # Nazewnictwo
