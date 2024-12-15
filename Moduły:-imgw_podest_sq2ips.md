@@ -13,4 +13,4 @@ Moduł [`imgw_podest_sq2ips`](../blob/master/modules/imgw_podest_sq2ips.py) pobi
 # Konfiguracja wodowskazów
 Aby ustawić zlewnie należy skorzystać ze skryptu [`imgw_podest_getid.py`](./Skrypty%3A-imgw_podest_getid)
 
-Z powodu bardzo dużej ilości wodowskazów, ich nazwy nie są domyślne w słowniku, trzeba je wygenerować z użyciem skryptu `imgw_podest_get_samples.py` (TODO)
+Z powodu bardzo dużej ilości wodowskazów, ich nazwy nie są domyślne w słowniku, trzeba je wygenerować z użyciem skryptu [`imgw_podest_get_samples.py`](Skrypty%3A-imgw_podest_get_samples).
