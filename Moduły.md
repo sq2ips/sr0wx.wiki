@@ -66,7 +66,7 @@ jego funkcja `get_data()` sprawdza czas używając biblioteki datetime, np. 12:0
 - meteo_yr_sq2ips - dane pogodowe z [yr.no](https://www.yr.no/)
 - openweather_sq9atk - dane pogodowe z [OpenWeatherMap](https://openweathermap.org/)
 - meteo_sq9atk - Pogoda z [pogoda.onet.pl](https://pogoda.onet.pl/)
-- imgw_podest_sq2ips - dane z wodowskazów o przekroczeniach stanów rzek z [hydro.imgw.pl](https://hydro.imgw.pl/)
+- [imgw_podest_sq2ips](Modu%C5%82y%3A-imgw_podest_sq2ips) - dane z wodowskazów o przekroczeniach stanów rzek z [hydro.imgw.pl](https://hydro.imgw.pl/)
 - air_pollution_sq9atk - zanieczyszczenia powietrza z [GIOŚ](https://powietrze.gios.gov.pl/pjp/maps/measuringstation)
 - airly_sq9atk - zanieczyszczenia powietrza z [Airly](https://airly.org/)
 - fires_sq2ips - informacja o stopniu zagrożenia pożarowego lasów z [TRAX elektronik](https://www.traxelektronik.pl/pogoda/las/)
