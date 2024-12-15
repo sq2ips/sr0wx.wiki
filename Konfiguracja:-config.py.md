@@ -34,7 +34,7 @@ Parametr | typ | funkcja
 `upstream_url` | string | url do sprawdzania aktualizacji
 `read_source_msg` | bool | W przypadku włączenia odczytuje na końcu komunikatu wszystkie źródła danych uruchomionych modułów
 `hello_message` | lista | lista sampli do odtworzenia przed komunikatem
-`goodbye_message` | lista sampli do odtworzenia po komunikacie
+`goodbye_message` | lista | lista sampli do odtworzenia po komunikacie
 `data_sources_error_message` | list | lista określająca sample informujące o braku połączenia z internetem
 
 ## Moduły
