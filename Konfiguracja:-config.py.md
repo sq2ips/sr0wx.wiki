@@ -17,7 +17,7 @@ Parametr | typ | funkcja
 `serial_port` | string | Port szeregowy używany do PTT np. `/dev/ttyUSB0`, w przypadku `None` PTT przez port szeregowy jest wyłączone
 `serial_baud_rate` | int | baudrate portu szeregowego
 `serial_signal` | string | sygnał używany do uruchomienia PTT, wspierane opcje to `DTR` lub `DTR`
-`rpi_pin` | string | pi używany do załączania PTT w przypadku Raspberry Pi, w przypadku `None` PTT przez GPIO jest wyłączone
+`rpi_pin` | int | pi używany do załączania PTT w przypadku Raspberry Pi, w przypadku `None` PTT przez GPIO jest wyłączone
 `multi_processing` | bool | Wieloprocesowość modułów, wszystkie uruchamiają się jednocześnie
 `pool_workers` | int | Ilość równoległych procesów w przypadku multiprocessingu
 `general_timeout` | int | Limit czasu na uruchomienie wszystkich modułów
