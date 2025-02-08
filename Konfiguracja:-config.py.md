@@ -12,6 +12,8 @@ W tej sekcji nie ustawia się żadnych parametrów, importuje ona je natomiast z
 Tutaj znajduje się główna konfiguracja rdzenia, tutaj jest lista parametrów wraz z ich znaczeniem:
 Parametr | typ | funkcja
 --- | --- | ---
+`lat` | float | Szerokość geograficzna stacji (używana na mapie i do modułów pogody)
+`lon` | float | Długość geograficzna stacji (używana na mapie i do modułów pogody)
 `ctcss_tone` | float | częstotliwość nadawanego tonu CTCSS np. `67.0`, w przypadku `None` jest wyłączony
 `ctcss_volume` | int | głośność tonu CTCSS
 `serial_port` | string | Port szeregowy używany do PTT np. `/dev/ttyUSB0`, w przypadku `None` PTT przez port szeregowy jest wyłączone
