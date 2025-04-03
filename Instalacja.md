@@ -104,18 +104,12 @@ sudo apt install git ffmpeg python3 python3-pip python3-virtualenv nano
 ```
 
 ## Pobieranie projektu
-Teraz należy przejść do katalogu, w którym ma być zainstalowany projekt, może być to np katalog domowy. będą tu dwa katalogi: `sr0wx/` czyli sam program oraz `logs/` czyli logi programu.
+Teraz należy przejść do katalogu, w którym ma być zainstalowany projekt, może być to np katalog domowy.
 
 Następnie należy sklonować repozytorium:
 ```bash
 git clone https://github.com/sq2ips/sr0wx.git
 ```
-
-utworzyć katalog logów:
-```bash
-mkdir -p logs/pogoda/
-```
-ustawienia nazw katalogów logów można zmienić tak (TODO).
 
 Teraz należy wejść do wcześniej sklonowanego repozytorium:
 ```bash
@@ -127,46 +121,22 @@ następnie pobrać pod-moduły:
 git submodule update --init --recursive
 ```
 
-## Biblioteki pythona
-Program bazuje na wirtualny środowisku pythona, na początku należy je utwożyć:
+## Instalacja środowiska
+W przypadku Raspberry Pi przed uruchomieniem skryptu należy zmienić `requirements.txt` na `requirements-rpi.txt` w pliku `setup.sh`:
+
 ```bash
-python3 -m venv wxenv
+./setup.sh
 ```
 
-teraz je aktywować:
-```bash
-source wxenv/bin/activate
-```
-
-Przed path'em w konsoli powinno wyświetlać się teraz `(wxenv)`, oznacza to, że program procuje w wirtualnym środowisku.
-
-Warto najpierw zaktualizować pip:
-```bash
-pip install --upgrade pip
-```
-
-A następnie trzeba zainstalować zależności:
-
-- W przypadku zwykłego komputera:
-```
-pip install -r requirements.txt
-```
-- W przypadku Raspberry Pi:
-```
-pip install -r requirements-rpi.txt
-```
 Po chwili powinien pokazać się komunikat podobny do tego:
 ![2024-08-23_11-41](https://github.com/user-attachments/assets/48bb6069-a928-42a7-b244-ea80d79f808c)
 oznacza, że wszystko zainstalowało się prawidłowo.
 
-## .env
+## Klucze do API w pliku `.env`
 
-Do uruchomienia programu potrzebny jest plik .env, w którym znajduje się część konfiguracji, głównie klucze API, można skopiować przykładowy plik komendą:
-```bash
-cp .env.example .env
-```
+Skrypt `setup.sh` tworzy plik `.env` w którym należy podać główne klucze API
 
-## pierwsze uruchomienie
+## Pierwsze uruchomienie
 
 Teraz program jest gotowy do testowego uruchomienia, można je wykonać komendą:
 
